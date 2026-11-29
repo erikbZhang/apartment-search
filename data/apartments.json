@@ -13110,14 +13110,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.8015,
       "lon": -122.4085,
       "notes": "From Craigslist · posted Oct 29, 8:27 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-10-29T22:07:30.208Z"
+      "added_at": "2026-10-29T22:07:30.208Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-11-29T11:09:28.393Z"
     },
     {
       "id": "cl_7992145407",
@@ -14010,14 +14012,16 @@
       "bathrooms": 2,
       "sqft": 1750,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.791374,
       "lon": -122.416141,
       "notes": "From Redfin · $8500 · SCHEDULE A SHOWING ONLINE AT: showmojo.com/lrt/df64a100c5 ---- Luxury Flat in Nob Hill, EV Pkg, View Deck | Brown & Patki Inc. Showing times",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-11-19T08:05:48.206Z"
+      "added_at": "2026-11-19T08:05:48.206Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-11-29T11:09:28.393Z"
     },
     {
       "id": "rc_1308-California-St,-San-Francisco,-CA-94109",
