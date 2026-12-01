@@ -13629,14 +13629,16 @@
       "bathrooms": 2,
       "sqft": 1800,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.780085,
       "lon": -122.4447919,
       "notes": "From Redfin · $8995 · Sweeping views and abundant natural light define this beautifully renovated 3BD/2BA top-floor residence in a three-unit Anza Vista building.",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-11-11T08:32:42.906Z"
+      "added_at": "2026-11-11T08:32:42.906Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-01T12:42:02.126Z"
     },
     {
       "id": "cl_7998858051",
@@ -14279,6 +14281,25 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-11-29T02:43:53.868Z"
+    },
+    {
+      "id": "rf_805fb371-8ed3-4803-8e44-dc552ea576c7",
+      "url": "https://www.redfin.com/CA/San-Francisco/1314A-Fulton-St-94117/home/207189482",
+      "address": "1314A Fulton St",
+      "neighborhood": "Western Addition",
+      "price": 6995,
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "sqft": null,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7770555,
+      "lon": -122.4388878,
+      "notes": "From Redfin · $6995 · SCHEDULE A SHOWING ONLINE AT: showmojo.com/lrt/8a5935d0d5 ---- Welcome to 1314A Fulton Street, a beautifully updated top-floor 3-bedroom, 1-",
+      "seen_by": [],
+      "added_by": "redfin",
+      "added_at": "2026-12-01T12:42:02.126Z"
     }
   ]
 }
