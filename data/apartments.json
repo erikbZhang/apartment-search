@@ -14325,6 +14325,44 @@
       "seen_by": [],
       "added_by": "rentcast",
       "added_at": "2026-12-02T06:58:05.417Z"
+    },
+    {
+      "id": "cl_8010692787",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-nob-hill-remodeled-flat/8010692787.html",
+      "address": "Nob Hill - Remodeled Flat",
+      "neighborhood": "Nob Hill",
+      "price": 7950,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7946,
+      "lon": -122.4181,
+      "notes": "From Craigslist · posted Dec 4, 8:17 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-04T08:28:13.225Z"
+    },
+    {
+      "id": "cl_8010340428",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-bedroom-bathroom-single/8010340428.html",
+      "address": "3 bedroom 1 bathroom single family House - Cow Hollow Victorian House",
+      "neighborhood": "Marina",
+      "price": 9000,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7983,
+      "lon": -122.4391,
+      "notes": "From Craigslist · posted Dec 3, 6:14 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-04T08:28:13.225Z"
     }
   ]
 }
