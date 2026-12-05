@@ -14363,6 +14363,25 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-04T08:28:13.225Z"
+    },
+    {
+      "id": "cl_8010894723",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-id489-noe-valley-large/8010894723.html",
+      "address": "ID#489: Noe Valley Large 3BR/2BA Top Flat w/Balcony, Parking",
+      "neighborhood": "Noe Valley",
+      "price": 8900,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.749,
+      "lon": -122.4316,
+      "notes": "From Craigslist · posted Dec 4, 5:51 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-05T00:18:44.958Z"
     }
   ]
 }
