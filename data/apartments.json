@@ -13362,14 +13362,16 @@
       "bathrooms": 2.5,
       "sqft": 1460,
       "available": "2026-11-07T00:00:00Z",
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7926772,
       "lon": -122.4146235,
       "notes": "From Redfin · $6717–$11358 · Nob Hill Tower is an architectural gem resting on the city's hilltops in the heart of the sophisticated Nob Hill neighborhood, offering maje",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-11-04T18:17:54.315Z"
+      "added_at": "2026-11-04T18:17:54.315Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-05T17:34:43.205Z"
     },
     {
       "id": "cl_7995503931",
