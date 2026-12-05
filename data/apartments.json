@@ -13936,14 +13936,16 @@
       "bathrooms": 2,
       "sqft": null,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7474584,
       "lon": -122.4327359,
       "notes": "From Redfin · $7500 · Welcome to 4162 Cesar Chavez Street! This spacious, top floor, light-filled full floor flat is located in the heart of Noe Valley, yet tucke",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-11-18T09:23:07.301Z"
+      "added_at": "2026-11-18T09:23:07.301Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-05T08:35:07.416Z"
     },
     {
       "id": "rc_4162-Cesar-Chavez-St,-San-Francisco,-CA-94131",
@@ -14161,14 +14163,16 @@
       "bathrooms": 1,
       "sqft": 931,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7760859,
       "lon": -122.4317854,
       "notes": "From Redfin · $6200",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-11-24T16:37:44.606Z"
+      "added_at": "2026-11-24T16:37:44.606Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-05T08:35:07.416Z"
     },
     {
       "id": "cl_8006129523",
