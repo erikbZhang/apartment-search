@@ -14409,6 +14409,25 @@
       "seen_by": [],
       "added_by": "redfin",
       "added_at": "2026-12-06T22:08:20.583Z"
+    },
+    {
+      "id": "cl_8011916817",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-id1975-marina-3br-2ba/8011916817.html",
+      "address": "ID#1975: Marina 3BR/2BA Remodeled Flat w/Deck and Parking",
+      "neighborhood": "Marina",
+      "price": 9500,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.8055,
+      "lon": -122.4373,
+      "notes": "From Craigslist · posted Dec 6, 6:52 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-07T03:51:53.688Z"
     }
   ]
 }
