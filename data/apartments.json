@@ -14428,6 +14428,25 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-07T03:51:53.688Z"
+    },
+    {
+      "id": "rf_e9d89ece-ebd9-4798-a56b-6503e9e69142",
+      "url": "https://www.redfin.com/CA/San-Francisco/501-Day-St-94131/home/843852",
+      "address": "501 Day St",
+      "neighborhood": "Noe Valley",
+      "price": 8500,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 1500,
+      "available": "2026-12-15T00:00:00Z",
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7423685,
+      "lon": -122.4334894,
+      "notes": "From Redfin · $8500 · Beautifully situated on a premier corner lot in Noe Valley, this bright and spacious split-level home offers classic charm with modern updat",
+      "seen_by": [],
+      "added_by": "redfin",
+      "added_at": "2026-12-08T03:52:14.689Z"
     }
   ]
 }
