@@ -14449,6 +14449,44 @@
       "seen_by": [],
       "added_by": "redfin",
       "added_at": "2026-12-08T03:52:14.689Z"
+    },
+    {
+      "id": "cl_8013189675",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-remodeled-noe-valley/8013189675.html",
+      "address": "Remodeled Noe Valley Charmer! 24th & Diamond",
+      "neighborhood": "Noe Valley",
+      "price": 7795,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 1300,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7511,
+      "lon": -122.4368,
+      "notes": "From Craigslist · posted Dec 9, 12:29 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-09T01:10:41.212Z"
+    },
+    {
+      "id": "cl_7999252704",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-bright-spacious-br-ba-in/7999252704.html",
+      "address": "BRIGHT SPACIOUS 2 BR /1 BA in Heart of SF!",
+      "neighborhood": "Pac Hts",
+      "price": 5650,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7846,
+      "lon": -122.4312,
+      "notes": "From Craigslist · posted Dec 8, 4:19 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-09T01:10:41.212Z"
     }
   ]
 }
