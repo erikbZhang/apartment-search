@@ -14609,6 +14609,25 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-10T20:23:46.351Z"
+    },
+    {
+      "id": "rc_1687-Church-St,-San-Francisco,-CA-94131",
+      "url": "https://www.google.com/search?q=1687%20Church%20St%2C%20San%20Francisco%2C%20CA%2094131%20for%20rent",
+      "address": "1687 Church St, San Francisco, CA 94131",
+      "neighborhood": "Noe Valley",
+      "price": 7500,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 1200,
+      "available": "2026-12-11",
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.743904,
+      "lon": -122.426483,
+      "notes": "From RentCast · $7500 · 1d on market",
+      "seen_by": [],
+      "added_by": "rentcast",
+      "added_at": "2026-12-11T02:40:29.533Z"
     }
   ]
 }
