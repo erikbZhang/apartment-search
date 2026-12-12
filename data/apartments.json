@@ -14668,6 +14668,25 @@
       "seen_by": [],
       "added_by": "redfin",
       "added_at": "2026-12-11T10:41:27.939Z"
+    },
+    {
+      "id": "rc_501-Day-St,-San-Francisco,-CA-94131",
+      "url": "https://www.google.com/search?q=501%20Day%20St%2C%20San%20Francisco%2C%20CA%2094131%20for%20rent",
+      "address": "501 Day St, San Francisco, CA 94131",
+      "neighborhood": "Noe Valley",
+      "price": 8500,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 1500,
+      "available": "2025-06-27",
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.742344,
+      "lon": -122.433536,
+      "notes": "From RentCast · $8500 · 534d on market",
+      "seen_by": [],
+      "added_by": "rentcast",
+      "added_at": "2026-12-12T02:31:48.443Z"
     }
   ]
 }
