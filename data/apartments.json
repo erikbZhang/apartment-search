@@ -14192,14 +14192,16 @@
       "bathrooms": null,
       "sqft": 1400,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7855,
       "lon": -122.4379,
       "notes": "From Craigslist · posted Nov 25, 4:09 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-11-25T10:37:57.017Z"
+      "added_at": "2026-11-25T10:37:57.017Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-12T03:50:01.795Z"
     },
     {
       "id": "rf_509759d6-ac2e-4452-9e47-2e5adba2012f",
@@ -14687,6 +14689,25 @@
       "seen_by": [],
       "added_by": "rentcast",
       "added_at": "2026-12-12T02:31:48.443Z"
+    },
+    {
+      "id": "cl_8014760043",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-woodland-sanctuary-in-the/8014760043.html",
+      "address": "Woodland Sanctuary in the Heart of Noe Valley | Sweeping Skyline Views",
+      "neighborhood": "Noe Valley",
+      "price": 12000,
+      "bedrooms": 4,
+      "bathrooms": null,
+      "sqft": 1924,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7474,
+      "lon": -122.4315,
+      "notes": "From Craigslist · posted Dec 11, 11:32 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-12T03:50:01.795Z"
     }
   ]
 }
