@@ -14489,14 +14489,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7846,
       "lon": -122.4312,
       "notes": "From Craigslist · posted Dec 8, 4:19 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-09T01:10:41.212Z"
+      "added_at": "2026-12-09T01:10:41.212Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-12T19:03:15.295Z"
     },
     {
       "id": "cl_8013560931",
@@ -14708,6 +14710,25 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-12T03:50:01.795Z"
+    },
+    {
+      "id": "rf_1dedebd9-c500-4199-820a-b91abd79e511",
+      "url": "https://www.redfin.com/CA/San-Francisco/1348-Noe-St-94131/home/1823362",
+      "address": "1348 Noe St",
+      "neighborhood": "Noe Valley",
+      "price": 12000,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "sqft": 1924,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7475207,
+      "lon": -122.4317669,
+      "notes": "From Redfin · $12000 · SCHEDULE A SHOWING ONLINE AT: showmojo.com/lrt/62f7fa50d7 ---- Woodland Sanctuary in the Heart of Noe Valley | Sweeping Skyline Views, Priva",
+      "seen_by": [],
+      "added_by": "redfin",
+      "added_at": "2026-12-12T19:03:15.295Z"
     }
   ]
 }
