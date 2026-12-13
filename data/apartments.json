@@ -14626,14 +14626,16 @@
       "bathrooms": 2,
       "sqft": 1200,
       "available": "2026-12-11",
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.743904,
       "lon": -122.426483,
       "notes": "From RentCast · $7500 · 1d on market",
       "seen_by": [],
       "added_by": "rentcast",
-      "added_at": "2026-12-11T02:40:29.533Z"
+      "added_at": "2026-12-11T02:40:29.533Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-13T01:13:08.291Z"
     },
     {
       "id": "rf_d33ce4de-f32b-45f1-801b-f22e61261236",
@@ -14683,14 +14685,16 @@
       "bathrooms": 2,
       "sqft": 1500,
       "available": "2025-06-27",
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.742344,
       "lon": -122.433536,
       "notes": "From RentCast · $8500 · 534d on market",
       "seen_by": [],
       "added_by": "rentcast",
-      "added_at": "2026-12-12T02:31:48.443Z"
+      "added_at": "2026-12-12T02:31:48.443Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-13T01:13:08.291Z"
     },
     {
       "id": "cl_8014760043",
@@ -14729,6 +14733,25 @@
       "seen_by": [],
       "added_by": "redfin",
       "added_at": "2026-12-12T19:03:15.295Z"
+    },
+    {
+      "id": "rc_1467-Jefferson-St,-San-Francisco,-CA-94123",
+      "url": "https://www.google.com/search?q=1467%20Jefferson%20St%2C%20San%20Francisco%2C%20CA%2094123%20for%20rent",
+      "address": "1467 Jefferson St, San Francisco, CA 94123",
+      "neighborhood": "Marina",
+      "price": 9500,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": null,
+      "available": "2026-12-06",
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.805338,
+      "lon": -122.436621,
+      "notes": "From RentCast · $9500 · 8d on market",
+      "seen_by": [],
+      "added_by": "rentcast",
+      "added_at": "2026-12-13T01:13:08.291Z"
     }
   ]
 }
