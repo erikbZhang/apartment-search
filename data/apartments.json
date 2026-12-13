@@ -13862,14 +13862,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.8012,
       "lon": -122.4144,
       "notes": "From Craigslist · posted Nov 13, 12:15 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-11-13T02:13:16.545Z"
+      "added_at": "2026-11-13T02:13:16.545Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-13T08:16:36.648Z"
     },
     {
       "id": "cl_8000277996",
@@ -14752,6 +14754,44 @@
       "seen_by": [],
       "added_by": "rentcast",
       "added_at": "2026-12-13T01:13:08.291Z"
+    },
+    {
+      "id": "cl_8015232696",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-beautifully-remodeled-two/8015232696.html",
+      "address": "Beautifully Remodeled Two-Lvl Victorian Residence — 4 Br,  4 Ba, 1 Car",
+      "neighborhood": "Noe Valley",
+      "price": 10000,
+      "bedrooms": 4,
+      "bathrooms": null,
+      "sqft": 2200,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.739,
+      "lon": -122.4251,
+      "notes": "From Craigslist · posted Dec 12, 10:30 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-13T08:16:36.648Z"
+    },
+    {
+      "id": "cl_8015164341",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-luxury-nob-hill-bedroom/8015164341.html",
+      "address": "Luxury Nob Hill 4 Bedroom/2 Bathroom flat",
+      "neighborhood": "Nob Hill",
+      "price": 12700,
+      "bedrooms": 4,
+      "bathrooms": null,
+      "sqft": 2200,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7917,
+      "lon": -122.4186,
+      "notes": "From Craigslist · posted Dec 12, 8:44 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-13T08:16:36.648Z"
     }
   ]
 }
