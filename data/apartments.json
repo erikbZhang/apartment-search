@@ -14746,14 +14746,16 @@
       "bathrooms": 2,
       "sqft": null,
       "available": "2026-12-06",
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.805338,
       "lon": -122.436621,
       "notes": "From RentCast · $9500 · 8d on market",
       "seen_by": [],
       "added_by": "rentcast",
-      "added_at": "2026-12-13T01:13:08.291Z"
+      "added_at": "2026-12-13T01:13:08.291Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-14T01:00:48.978Z"
     },
     {
       "id": "cl_8015232696",
@@ -14792,6 +14794,44 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-13T08:16:36.648Z"
+    },
+    {
+      "id": "rc_1348-Noe-St,-San-Francisco,-CA-94131",
+      "url": "https://www.google.com/search?q=1348%20Noe%20St%2C%20San%20Francisco%2C%20CA%2094131%20for%20rent",
+      "address": "1348 Noe St, San Francisco, CA 94131",
+      "neighborhood": "Noe Valley",
+      "price": 12000,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "sqft": 1924,
+      "available": "2026-12-12",
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.747516,
+      "lon": -122.431804,
+      "notes": "From RentCast · $12000 · 2d on market",
+      "seen_by": [],
+      "added_by": "rentcast",
+      "added_at": "2026-12-14T01:00:48.978Z"
+    },
+    {
+      "id": "rc_422-29th-St,-San-Francisco,-CA-94131",
+      "url": "https://www.google.com/search?q=422%2029th%20St%2C%20San%20Francisco%2C%20CA%2094131%20for%20rent",
+      "address": "422 29th St, San Francisco, CA 94131",
+      "neighborhood": "Noe Valley",
+      "price": 9350,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 1700,
+      "available": "2026-12-12",
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.743764,
+      "lon": -122.429528,
+      "notes": "From RentCast · $9350 · 2d on market",
+      "seen_by": [],
+      "added_by": "rentcast",
+      "added_at": "2026-12-14T01:00:48.978Z"
     }
   ]
 }
