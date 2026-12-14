@@ -13883,14 +13883,16 @@
       "bathrooms": null,
       "sqft": 1425,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7458,
       "lon": -122.4291,
       "notes": "From Craigslist · posted Nov 13, 11:25 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-11-13T23:58:56.126Z"
+      "added_at": "2026-11-13T23:58:56.126Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-14T14:59:28.738Z"
     },
     {
       "id": "rf_3a9a0d34-e997-4153-9242-641ec93da685",
@@ -14318,14 +14320,16 @@
       "bathrooms": 1,
       "sqft": null,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7770555,
       "lon": -122.4388878,
       "notes": "From Redfin · $6995 · SCHEDULE A SHOWING ONLINE AT: showmojo.com/lrt/8a5935d0d5 ---- Welcome to 1314A Fulton Street, a beautifully updated top-floor 3-bedroom, 1-",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-12-01T12:42:02.126Z"
+      "added_at": "2026-12-01T12:42:02.126Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-14T14:59:28.738Z"
     },
     {
       "id": "rc_1314A-Fulton-St,-Unit-A,-San-Francisco,-CA-94117",
