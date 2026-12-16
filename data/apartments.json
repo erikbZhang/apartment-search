@@ -13782,14 +13782,16 @@
       "bathrooms": 1,
       "sqft": 796,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7840495,
       "lon": -122.4239777,
       "notes": "From Redfin · $4995–$5995 · Welcome to Carillon Tower! Carillon Tower offers SPECTACULAR VIEWS from atop Cathedral Hill in the center of San Francisco. Each apartment h",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-11-12T04:39:44.969Z"
+      "added_at": "2026-11-12T04:39:44.969Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-16T23:16:34.949Z"
     },
     {
       "id": "cl_7997880846",
@@ -14596,14 +14598,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7538,
       "lon": -122.4264,
       "notes": "From Craigslist · posted Dec 10, 11:46 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-10T20:23:46.351Z"
+      "added_at": "2026-12-10T20:23:46.351Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-16T23:16:34.949Z"
     },
     {
       "id": "cl_8013850287",
@@ -14615,14 +14619,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7538,
       "lon": -122.4264,
       "notes": "From Craigslist · posted Dec 10, 11:35 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-10T20:23:46.351Z"
+      "added_at": "2026-12-10T20:23:46.351Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-16T23:16:34.949Z"
     },
     {
       "id": "rc_1687-Church-St,-San-Francisco,-CA-94131",
@@ -14929,14 +14935,16 @@
       "bathrooms": null,
       "sqft": 2010,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7877,
       "lon": -122.4358,
       "notes": "From Craigslist · posted Dec 16, 4:02 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-16T05:19:29.345Z"
+      "added_at": "2026-12-16T05:19:29.345Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-16T23:16:34.949Z"
     },
     {
       "id": "rf_f82697ae-ddbb-4524-8510-cbce269b8b95",
@@ -14948,14 +14956,35 @@
       "bathrooms": 2,
       "sqft": 910,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7859867,
       "lon": -122.4150442,
       "notes": "From Redfin · $4295 · SCHEDULE A SHOWING ONLINE AT: showmojo.com/lrt/12d9c300da ---- 3D Tour: https://real.vision/my/535-leavenworth-street-1/tour Welcome to 535 ",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-12-16T16:25:33.113Z"
+      "added_at": "2026-12-16T16:25:33.113Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-16T23:16:34.949Z"
+    },
+    {
+      "id": "rf_b7de36d9-a869-4de0-bcb8-1402ee0c0eef",
+      "url": "https://www.redfin.com/CA/San-Francisco/535-Leavenworth-St-94109/unit-1/home/207406866",
+      "address": "535 Leavenworth St Apt 1",
+      "neighborhood": "Downtown/Civic Center",
+      "price": 4295,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 910,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7859867,
+      "lon": -122.4150442,
+      "notes": "From Redfin · $4295 · 3D Tour: https real vision my 535-leavenworth-street-1 tour Welcome to 535 Leavenworth Street, Unit 01! This spacious and inviting three-bed",
+      "seen_by": [],
+      "added_by": "redfin",
+      "added_at": "2026-12-16T23:16:34.949Z"
     }
   ]
 }
