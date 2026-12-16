@@ -14849,14 +14849,16 @@
       "bathrooms": null,
       "sqft": 1253,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7752,
       "lon": -122.429,
       "notes": "From Craigslist · posted Dec 15, 7:08 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-15T11:51:19.624Z"
+      "added_at": "2026-12-15T11:51:19.624Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-16T05:19:29.345Z"
     },
     {
       "id": "cl_8016253332",
@@ -14887,14 +14889,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7933,
       "lon": -122.4427,
       "notes": "From Craigslist · posted Dec 15, 7:08 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-15T11:51:19.624Z"
+      "added_at": "2026-12-15T11:51:19.624Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-16T05:19:29.345Z"
     },
     {
       "id": "rc_535-Leavenworth-St,-Apt-1,-San-Francisco,-CA-94109",
@@ -14914,6 +14918,25 @@
       "seen_by": [],
       "added_by": "rentcast",
       "added_at": "2026-12-16T04:21:34.650Z"
+    },
+    {
+      "id": "cl_8016839742",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-pacific-heights-fillmore/8016839742.html",
+      "address": "Pacific Heights / Fillmore 3–BR/2.5–BA House ($5,700) – Private Garden",
+      "neighborhood": "Pacific Heights",
+      "price": 5700,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 2010,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7877,
+      "lon": -122.4358,
+      "notes": "From Craigslist · posted Dec 16, 4:02 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-16T05:19:29.345Z"
     }
   ]
 }
