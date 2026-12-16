@@ -14895,6 +14895,25 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-15T11:51:19.624Z"
+    },
+    {
+      "id": "rc_535-Leavenworth-St,-Apt-1,-San-Francisco,-CA-94109",
+      "url": "https://www.google.com/search?q=535%20Leavenworth%20St%2C%20Apt%201%2C%20San%20Francisco%2C%20CA%2094109%20for%20rent",
+      "address": "535 Leavenworth St, Apt 1, San Francisco, CA 94109",
+      "neighborhood": "Downtown/Civic Center",
+      "price": 4295,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 910,
+      "available": "2026-12-15",
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.785965,
+      "lon": -122.415054,
+      "notes": "From RentCast · $4295 · 2d on market",
+      "seen_by": [],
+      "added_by": "rentcast",
+      "added_at": "2026-12-16T04:21:34.650Z"
     }
   ]
 }
