@@ -14937,6 +14937,25 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-16T05:19:29.345Z"
+    },
+    {
+      "id": "rf_f82697ae-ddbb-4524-8510-cbce269b8b95",
+      "url": "https://www.redfin.com/CA/San-Francisco/535-Leavenworth-St-94109/apartment/554635",
+      "address": "535 Leavenworth St",
+      "neighborhood": "Downtown/Civic Center",
+      "price": 4295,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 910,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7859867,
+      "lon": -122.4150442,
+      "notes": "From Redfin · $4295 · SCHEDULE A SHOWING ONLINE AT: showmojo.com/lrt/12d9c300da ---- 3D Tour: https://real.vision/my/535-leavenworth-street-1/tour Welcome to 535 ",
+      "seen_by": [],
+      "added_by": "redfin",
+      "added_at": "2026-12-16T16:25:33.113Z"
     }
   ]
 }
