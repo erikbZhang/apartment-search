@@ -14461,14 +14461,16 @@
       "bathrooms": 2,
       "sqft": 1500,
       "available": "2026-12-15T00:00:00Z",
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7423685,
       "lon": -122.4334894,
       "notes": "From Redfin · $8500 · Beautifully situated on a premier corner lot in Noe Valley, this bright and spacious split-level home offers classic charm with modern updat",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-12-08T03:52:14.689Z"
+      "added_at": "2026-12-08T03:52:14.689Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-18T05:59:28.707Z"
     },
     {
       "id": "cl_8013189675",
