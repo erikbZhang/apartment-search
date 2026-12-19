@@ -14821,14 +14821,16 @@
       "bathrooms": 3,
       "sqft": 1924,
       "available": "2026-12-12",
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.747516,
       "lon": -122.431804,
       "notes": "From RentCast · $12000 · 2d on market",
       "seen_by": [],
       "added_by": "rentcast",
-      "added_at": "2026-12-14T01:00:48.978Z"
+      "added_at": "2026-12-14T01:00:48.978Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-19T15:00:13.996Z"
     },
     {
       "id": "rc_422-29th-St,-San-Francisco,-CA-94131",
