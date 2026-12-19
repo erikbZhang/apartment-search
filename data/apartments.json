@@ -14993,6 +14993,44 @@
       "seen_by": [],
       "added_by": "redfin",
       "added_at": "2026-12-16T23:16:34.949Z"
+    },
+    {
+      "id": "rf_2a44c65f-14c6-415f-94f7-9ed75068d4a5",
+      "url": "https://www.redfin.com/CA/San-Francisco/2719-Franklin-St-94123/home/177199315",
+      "address": "2719 Franklin St",
+      "neighborhood": "Marina",
+      "price": 2595,
+      "bedrooms": 3,
+      "bathrooms": 4,
+      "sqft": 2310,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.79957,
+      "lon": -122.426169,
+      "notes": "From Redfin · $2595 · SCHEDULE A SHOWING ONLINE AT: showmojo.com/lrt/2af7d9a0dc ---- This three-bedroom rental home with four full bathrooms is at 2719 Franklin S",
+      "seen_by": [],
+      "added_by": "redfin",
+      "added_at": "2026-12-19T16:10:06.287Z"
+    },
+    {
+      "id": "rf_b94312d7-a61b-4588-97d8-ccc44ebac7ca",
+      "url": "https://www.redfin.com/CA/San-Francisco/3008-Clay-St-94115/home/1375188",
+      "address": "3008 Clay St",
+      "neighborhood": "Pacific Heights",
+      "price": 2550,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "sqft": 2117,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.789838,
+      "lon": -122.442961,
+      "notes": "From Redfin · $2550 · SCHEDULE A SHOWING ONLINE AT: showmojo.com/lrt/8297a780dc ---- This three-bedroom rental home with three full bathrooms is at 3008 Clay St i",
+      "seen_by": [],
+      "added_by": "redfin",
+      "added_at": "2026-12-19T16:10:06.287Z"
     }
   ]
 }
