@@ -14076,14 +14076,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7855,
       "lon": -122.4379,
       "notes": "From Craigslist · posted Nov 20, 6:11 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-11-20T14:30:18.717Z"
+      "added_at": "2026-11-20T14:30:18.717Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-20T13:53:02.823Z"
     },
     {
       "id": "rc_218-Haight-St,-Unit-2A,-San-Francisco,-CA-94102",
