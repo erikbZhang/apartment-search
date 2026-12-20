@@ -14387,14 +14387,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7983,
       "lon": -122.4391,
       "notes": "From Craigslist · posted Dec 3, 6:14 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-04T08:28:13.225Z"
+      "added_at": "2026-12-04T08:28:13.225Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-20T07:16:39.122Z"
     },
     {
       "id": "cl_8010894723",
@@ -15035,6 +15037,25 @@
       "seen_by": [],
       "added_by": "redfin",
       "added_at": "2026-12-19T16:10:06.287Z"
+    },
+    {
+      "id": "cl_8018870337",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-780-elizabeth-st-noe/8018870337.html",
+      "address": "780 Elizabeth St — $5800. (Noe Valley) — Victorian, EV, Deck & Views",
+      "neighborhood": "Noe Valley",
+      "price": 5800,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 2790,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7519,
+      "lon": -122.4381,
+      "notes": "From Craigslist · posted Dec 20, 4:21 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-20T07:16:39.122Z"
     }
   ]
 }
