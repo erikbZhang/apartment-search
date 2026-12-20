@@ -15031,14 +15031,16 @@
       "bathrooms": 3,
       "sqft": 2117,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.789838,
       "lon": -122.442961,
       "notes": "From Redfin · $2550 · SCHEDULE A SHOWING ONLINE AT: showmojo.com/lrt/8297a780dc ---- This three-bedroom rental home with three full bathrooms is at 3008 Clay St i",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-12-19T16:10:06.287Z"
+      "added_at": "2026-12-19T16:10:06.287Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-20T21:59:15.310Z"
     },
     {
       "id": "cl_8018870337",
