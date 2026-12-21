@@ -15062,6 +15062,25 @@
       "added_at": "2026-12-20T07:16:39.122Z",
       "prev_status": "to_see",
       "off_market_at": "2026-12-21T06:34:48.995Z"
+    },
+    {
+      "id": "rc_2037-Castro-St,-Unit-22B,-San-Francisco,-CA-94131",
+      "url": "https://www.google.com/search?q=2037%20Castro%20St%2C%20Unit%2022B%2C%20San%20Francisco%2C%20CA%2094131%20for%20rent",
+      "address": "2037 Castro St, Unit 22B, San Francisco, CA 94131",
+      "neighborhood": "Noe Valley",
+      "price": 6495,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": null,
+      "available": "2026-12-20",
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.745155,
+      "lon": -122.432915,
+      "notes": "From RentCast · $6495 · 2d on market",
+      "seen_by": [],
+      "added_by": "rentcast",
+      "added_at": "2026-12-21T19:04:03.081Z"
     }
   ]
 }
