@@ -15081,6 +15081,25 @@
       "seen_by": [],
       "added_by": "rentcast",
       "added_at": "2026-12-21T19:04:03.081Z"
+    },
+    {
+      "id": "cl_8019969990",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-modern-perfect-pacific/8019969990.html",
+      "address": "Modern, Perfect Pacific Heights Apartment & Bedroom in the Sky!",
+      "neighborhood": "Pacific Heights",
+      "price": 9250,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7856,
+      "lon": -122.4358,
+      "notes": "From Craigslist · posted Dec 22, 5:49 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-22T19:43:03.046Z"
     }
   ]
 }
