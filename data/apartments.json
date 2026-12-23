@@ -14429,14 +14429,16 @@
       "bathrooms": 2,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.8054602,
       "lon": -122.4365939,
       "notes": "From Redfin · $9000 · Beautiful top floor Marina flat.  This unit shows pride of ownership.  The living room w/fireplace is gracious.  There is a formal dining ro",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-12-06T22:08:20.583Z"
+      "added_at": "2026-12-06T22:08:20.583Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-23T19:23:00.569Z"
     },
     {
       "id": "cl_8011916817",
