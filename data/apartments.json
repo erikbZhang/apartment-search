@@ -15079,14 +15079,16 @@
       "bathrooms": 2,
       "sqft": null,
       "available": "2026-12-20",
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.745155,
       "lon": -122.432915,
       "notes": "From RentCast · $6495 · 2d on market",
       "seen_by": [],
       "added_by": "rentcast",
-      "added_at": "2026-12-21T19:04:03.081Z"
+      "added_at": "2026-12-21T19:04:03.081Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-27T16:16:36.793Z"
     },
     {
       "id": "cl_8019969990",
