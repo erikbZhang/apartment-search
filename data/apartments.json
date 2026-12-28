@@ -14999,14 +14999,16 @@
       "bathrooms": 2,
       "sqft": 910,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7859867,
       "lon": -122.4150442,
       "notes": "From Redfin · $4295 · 3D Tour: https real vision my 535-leavenworth-street-1 tour Welcome to 535 Leavenworth Street, Unit 01! This spacious and inviting three-bed",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-12-16T23:16:34.949Z"
+      "added_at": "2026-12-16T23:16:34.949Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-28T19:39:31.822Z"
     },
     {
       "id": "rf_2a44c65f-14c6-415f-94f7-9ed75068d4a5",
