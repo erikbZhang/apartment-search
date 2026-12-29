@@ -15135,6 +15135,25 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-26T14:31:08.261Z"
+    },
+    {
+      "id": "cl_8022945054",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-sun-filled-1200-sq-ft/8022945054.html",
+      "address": "Sun-Filled 1,200 Sq. Ft. Classic Noe Valley Edwardian Home| 3BR | 2 BA",
+      "neighborhood": "Noe Valley",
+      "price": 8250,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 1200,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7523,
+      "lon": -122.4386,
+      "notes": "From Craigslist · posted Dec 29, 6:59 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-29T23:58:46.882Z"
     }
   ]
 }
