@@ -14307,14 +14307,16 @@
       "bathrooms": null,
       "sqft": 2200,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.739,
       "lon": -122.4251,
       "notes": "From Craigslist · posted Nov 29, 1:51 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-11-29T02:43:53.868Z"
+      "added_at": "2026-11-29T02:43:53.868Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-29T10:11:06.158Z"
     },
     {
       "id": "rf_805fb371-8ed3-4803-8e44-dc552ea576c7",
