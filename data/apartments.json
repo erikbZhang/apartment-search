@@ -15175,6 +15175,25 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-30T19:57:58.249Z"
+    },
+    {
+      "id": "cl_8023706130",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-dolores-park-valencia/8023706130.html",
+      "address": "Dolores Park - Valencia Corridor - In Noe Valley 2 - 3 Bb Flat - Video",
+      "neighborhood": "Noe Valley",
+      "price": 5500,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7538,
+      "lon": -122.4264,
+      "notes": "From Craigslist · posted Dec 31, 8:04 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-31T15:51:03.428Z"
     }
   ]
 }
