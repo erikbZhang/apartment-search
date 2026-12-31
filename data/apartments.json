@@ -15194,6 +15194,25 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-31T15:51:03.428Z"
+    },
+    {
+      "id": "cl_8023964511",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-great-old-school/8023964511.html",
+      "address": "Great old school apartment based in the heart of North Beach",
+      "neighborhood": "North Beach",
+      "price": 8000,
+      "bedrooms": 4,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.8004,
+      "lon": -122.4091,
+      "notes": "From Craigslist · posted Dec 31, 9:09 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-31T21:37:50.922Z"
     }
   ]
 }
