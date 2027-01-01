@@ -14761,14 +14761,16 @@
       "bathrooms": 3,
       "sqft": 1924,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7475207,
       "lon": -122.4317669,
       "notes": "From Redfin · $12000 · SCHEDULE A SHOWING ONLINE AT: showmojo.com/lrt/62f7fa50d7 ---- Woodland Sanctuary in the Heart of Noe Valley | Sweeping Skyline Views, Priva",
       "seen_by": [],
       "added_by": "redfin",
-      "added_at": "2026-12-12T19:03:15.295Z"
+      "added_at": "2026-12-12T19:03:15.295Z",
+      "prev_status": "to_see",
+      "off_market_at": "2027-01-01T02:17:36.886Z"
     },
     {
       "id": "rc_1467-Jefferson-St,-San-Francisco,-CA-94123",
@@ -15213,6 +15215,25 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-31T21:37:50.922Z"
+    },
+    {
+      "id": "cl_8023964511",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-charming-apartment-based/8023964511.html",
+      "address": "Charming apartment based in the heart of North Beach",
+      "neighborhood": "North Beach",
+      "price": 8220,
+      "bedrooms": 4,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.8004,
+      "lon": -122.4091,
+      "notes": "From Craigslist · posted Dec 31, 9:09 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2027-01-01T02:17:36.886Z"
     }
   ]
 }
